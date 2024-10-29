@@ -38,8 +38,8 @@ Then, accessing to CUPS admin  (  TCP port 631 ),  activate "allow printing from
 &nbsp;
 &nbsp;
 Add the printer  "CUPS-PDF (Virtual PDF Printer)"  
-&nbsp;
-&nbsp;
+` `  
+` `
 ![image](https://github.com/user-attachments/assets/9cb9f8c8-f8c5-4387-85ed-c93e171ba303)
 
 - Mark "share this printer"  
