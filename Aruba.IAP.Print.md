@@ -90,20 +90,20 @@ P_303_241gina_de_prueba__ng_non-Linux-generated_files-job_3.pdf
 These CLI commands on Aruba shows the server and user:
 
 
-48:4a:e9:c1:52:2a# show airgroup servers
+`48:4a:e9:c1:52:2a# show airgroup servers`
 
-AirGroup Servers
-----------------
-MAC                IP        Type  Host Name  Service   VLAN  Wired/Wireless  Role  Group  Name  AP-Name
----                --        ----  ---------  -------   ----  --------------  ----  -----  ----  -------
-b8:27:eb:1b:72:58  10.3.3.2  mDNS  pi         airprint  3     wired                              48:4a:e9:c1:52:2a
-Num Servers: 1.
+`AirGroup Servers`
+`----------------`
+`MAC                IP        Type  Host Name  Service   VLAN  Wired/Wireless  Role  Group  Name  AP-Name`
+`---                --        ----  ---------  -------   ----  --------------  ----  -----  ----  -------`
+`b8:27:eb:1b:72:58  10.3.3.2  mDNS  pi         airprint  3     wired                              48:4a:e9:c1:52:2a`
+`Num Servers: 1.`
 
 
-48:4a:e9:c1:52:2a# show airgroup users
-AirGroup Users
---------------
-MAC                IP        Type  Host Name        VLAN  Wired/Wireless  Role       Group  Name             AP-Name
----                --        ----  ---------        ----  --------------  ----       -----  ----             -------
-84:7b:57:91:b8:56  10.2.2.3  mDNS  DESKTOP-9ENRF3B  1     wireless        testAruba         DESKTOP-9ENRF3B  48:4a:e9:c1:52:2a
+`48:4a:e9:c1:52:2a# show airgroup users`
+`AirGroup Users`
+`--------------`
+`MAC                IP        Type  Host Name        VLAN  Wired/Wireless  Role       Group  Name             AP-Name`
+`---                --        ----  ---------        ----  --------------  ----       -----  ----             -------`
+`84:7b:57:91:b8:56  10.2.2.3  mDNS  DESKTOP-9ENRF3B  1     wireless        testAruba         DESKTOP-9ENRF3B  48:4a:e9:c1:52:2a`
 
