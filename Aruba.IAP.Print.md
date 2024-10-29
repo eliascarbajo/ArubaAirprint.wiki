@@ -80,11 +80,11 @@ Then we can print a file, or a test page.
 
 On Rpi we can see the printer documents:
 
-pi@pi:~ $ ls /var/spool/cups-pdf/ANONYMOUS/
+`pi@pi:~ $ ls /var/spool/cups-pdf/ANONYMOUS/`
 
-P_303_241gina_de_prueba__ng_non-Linux-generated_files-job_1.pdf
-P_303_241gina_de_prueba__ng_non-Linux-generated_files-job_2.pdf
-P_303_241gina_de_prueba__ng_non-Linux-generated_files-job_3.pdf
+`P_303_241gina_de_prueba__ng_non-Linux-generated_files-job_1.pdf`
+`P_303_241gina_de_prueba__ng_non-Linux-generated_files-job_2.pdf`
+`P_303_241gina_de_prueba__ng_non-Linux-generated_files-job_3.pdf`
 
 
 These CLI commands on Aruba shows the server and user:
@@ -101,6 +101,7 @@ These CLI commands on Aruba shows the server and user:
 
 
 `48:4a:e9:c1:52:2a# show airgroup users`
+
 `AirGroup Users`
 `--------------`
 `MAC                IP        Type  Host Name        VLAN  Wired/Wireless  Role       Group  Name             AP-Name`
