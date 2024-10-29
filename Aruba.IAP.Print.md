@@ -29,29 +29,29 @@ Services Avahi for discovery using mDNS and service CUPS for printing are instal
 First,  install the virtual PDF printer:
 - sudo apt install cups-pdf
 
-Then, accessing to CUPS admin  (  TCP port 631 ),  activate "allow printing from internet" and "allow remote admin". 
+Then, accessing to CUPS admin  (  TCP port 631 ),  activate "allow printing from internet" and "allow remote admin".  
 
 ![image](https://github.com/user-attachments/assets/6f51e930-7e37-4510-893f-548e952f2c59)
 
-Add the printer  "CUPS-PDF (Virtual PDF Printer)" 
+Add the printer  "CUPS-PDF (Virtual PDF Printer)"  
 
 ![image](https://github.com/user-attachments/assets/9cb9f8c8-f8c5-4387-85ed-c93e171ba303)
 
-Mark "share this printer"
+Mark "share this printer"  
 
 ![image](https://github.com/user-attachments/assets/3d896104-0ecd-4a7f-a8b8-83d0743c8b92)
 
-Select "Generic"
+Select "Generic"  
 
 ![image](https://github.com/user-attachments/assets/fbf8e43e-807a-4635-9861-ba4e11f6f5b1)
 
 
-Then "Generic CUPS-PDF Printer (w/ options) (en)
+Then "Generic CUPS-PDF Printer (w/ options) (en)  
 
 ![image](https://github.com/user-attachments/assets/9783803d-b08a-458b-a336-f8b5fb2fec10)
 
 
-After that,  we can see mDNS announcements using Wireshark.
+After that,  we can see mDNS announcements using Wireshark.  
 
 ![image](https://github.com/user-attachments/assets/575b2f17-4692-4d83-a476-0c9e0e1a34b0)
 
@@ -59,19 +59,19 @@ After that,  we can see mDNS announcements using Wireshark.
 # 2. Configuring Aruba AP.
 Activate "Enable Bonjour"  and  "airprint" service.
 
-After that,  could be neccesary to restart Rpi or execute on Rpi "sudo systemctl restart cups"
+After that,  could be neccesary to restart Rpi or execute on Rpi "sudo systemctl restart cups"  
 
 ![image](https://github.com/user-attachments/assets/a47d445e-281b-4277-9fb3-2407140d344a)
 
 # 3. Add the printer on Windows PC.
 
-After adding the printer,  wait about 1 minute  (connecting ... installing ... ready )
+After adding the printer,  wait about 1 minute  (connecting ... installing ... ready )  
 
 
 
 ![image](https://github.com/user-attachments/assets/150ec8dc-a4a9-4e52-b9d0-c76593893cae)
 
-Then we can print a file, or a test page.
+Then we can print a file, or a test page.  
 
 ![image](https://github.com/user-attachments/assets/d6ac0216-b108-41f3-9070-2eb24e2a3e27)
 
@@ -86,7 +86,7 @@ On Rpi we can see the printer documents:
 
 `P_303_241gina_de_prueba__ng_non-Linux-generated_files-job_2.pdf`
 
-`P_303_241gina_de_prueba__ng_non-Linux-generated_files-job_3.pdf`
+`P_303_241gina_de_prueba__ng_non-Linux-generated_files-job_3.pdf`  
 
 
 These CLI commands on Aruba shows the server and user:
@@ -102,7 +102,7 @@ These CLI commands on Aruba shows the server and user:
 
 `---                --        ----  ---------  -------   ----  --------------  ----  -----  ----  -------`
 
-`b8:27:eb:1b:72:58  10.3.3.2  mDNS  pi         airprint  3     wired                              48:4a:e9:c1:52:2a`
+`b8:27:eb:1b:72:58  10.3.3.2  mDNS  pi         airprint  3     wired                              48:4a:e9:c1:52:2a`  
 
 
 
