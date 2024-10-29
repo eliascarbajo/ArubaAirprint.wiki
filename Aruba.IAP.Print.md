@@ -30,7 +30,9 @@ First,  install the virtual PDF printer:
 - sudo apt install cups-pdf
 
 Then, accessing to CUPS admin  (  TCP port 631 ),  activate "allow printing from internet" and "allow remote admin".  
-  
+&nbsp;
+&nbsp;
+
   
 ![image](https://github.com/user-attachments/assets/6f51e930-7e37-4510-893f-548e952f2c59)
 
