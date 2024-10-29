@@ -33,3 +33,26 @@ Then, accessing to CUPS admin  (  TCP port 631 ),  activate "allow printing from
 
 ![image](https://github.com/user-attachments/assets/6f51e930-7e37-4510-893f-548e952f2c59)
 
+Add the printer  "CUPS-PDF (Virtual PDF Printer)" 
+
+![image](https://github.com/user-attachments/assets/9cb9f8c8-f8c5-4387-85ed-c93e171ba303)
+
+Mark "share this printer"
+
+![image](https://github.com/user-attachments/assets/3d896104-0ecd-4a7f-a8b8-83d0743c8b92)
+
+Select "Generic"
+
+![image](https://github.com/user-attachments/assets/fbf8e43e-807a-4635-9861-ba4e11f6f5b1)
+
+
+Then "Generic CUPS-PDF Printer (w/ options) (en)
+
+![image](https://github.com/user-attachments/assets/9783803d-b08a-458b-a336-f8b5fb2fec10)
+
+
+After that,  we can see mDNS announcements using Wireshark.
+
+![image](https://github.com/user-attachments/assets/575b2f17-4692-4d83-a476-0c9e0e1a34b0)
+
+
